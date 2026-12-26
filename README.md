@@ -16,4 +16,4 @@ A cat that is your Mac's pointer, and wanders off on its own when the mouse rest
 
 ## Credits
 
-The cat, its moves, and its sounds are the work of [@bitan_builds](https://x.com/bitan_builds), from [Cat cursor](https://cat-cursor-xi.vercel.app). This is an unofficial fan project. Also uses [SettingsKit](https://github.com/Aeastr/SettingsKit) and [Sparkle](https://sparkle-project.org), both MIT.
+Uses [SettingsKit](https://github.com/Aeastr/SettingsKit) and [Sparkle](https://sparkle-project.org), both MIT.
